@@ -38,3 +38,4 @@ jobs:
           file: ./inventoryms-frontend/frontend.Dockerfile
           push: true
           tags: ${{ secrets.DOCKERHUB_USERNAME }}/inventoryms-docker-frontend:latest
+          
