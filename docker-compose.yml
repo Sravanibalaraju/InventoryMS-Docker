@@ -19,7 +19,7 @@ services:
       start_period: 30s
 
   backend:
-    image: sambhavsurthi/inventoryms-docker-backend:latest
+    image: sravanibalaraju/inventoryms-docker-backend:latest
     container_name: springboot
     ports:
       - "2025:2000"
@@ -35,7 +35,7 @@ services:
       - spring.datasource.password=docker
 
   frontend:
-    image: sambhavsurthi/inventoryms-docker-frontend:latest
+    image: sravanibalaraju/inventoryms-docker-frontend:latest
     container_name: react
     ports:
       - "3000:80"
